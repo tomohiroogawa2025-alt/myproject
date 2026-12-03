@@ -5,7 +5,13 @@
     <link>https://transit.jp/</link>
     <description>TRANSIT.jp のトップページから最新記事を定期取得して生成した非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:32:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:35:20 +0000</lastBuildDate>
+    <item>
+      <title>イ・ラン Interview 『声を出して、呼びかけて、話せばいいの』狂った女としてサバイブしてきた、私たちの声</title>
+      <link>https://transit.jp/article/south-korea/interview_lang-lee_2026</link>
+      <guid isPermaLink="true">https://transit.jp/article/south-korea/interview_lang-lee_2026</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>News｜『チャイの本』 インドと喫茶マニアの小林真樹と村山和之が紐解く、古今東西のチャイの全貌</title>
       <link>https://transit.jp/article/india/news_chai-books</link>
@@ -17,18 +23,6 @@
       <link>https://transit.jp/article/osaka/news_stratified-languages</link>
       <guid isPermaLink="true">https://transit.jp/article/osaka/news_stratified-languages</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>News｜音楽祭「flows」 Nujabesの名曲が蘇る生演奏と電子音楽を楽しむ1日</title>
-      <link>https://transit.jp/article/tokyo/news_flows2026</link>
-      <guid isPermaLink="true">https://transit.jp/article/tokyo/news_flows2026</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ニュージーランド北島の「オークランドでしたい10のこと」 ワイン、船旅、ファーマーズマーケット…and more！</title>
-      <link>https://transit.jp/article/new-zealand/t73_auckland_todo10</link>
-      <guid isPermaLink="true">https://transit.jp/article/new-zealand/t73_auckland_todo10</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>トルコ特集発売イベント 12/11（金）＠代官山 高野ユリカ、佐藤健寿×編集部 「過去と現在が交差する、 不思議の世界トルコで」</title>
