@@ -5,7 +5,7 @@
     <link>https://niewmedia.com/news/</link>
     <description>NiEWのNEWS新着記事から生成した非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:12:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:46:31 +0000</lastBuildDate>
     <item>
       <title>磯村勇斗企画の『第2回しずおか映画祭』開催決定、浜松市長を表敬訪問</title>
       <link>https://niewmedia.com/news/2612shizuokaeigasai/</link>
@@ -13,22 +13,10 @@
       <pubDate>Fri, 09 Jul 2027 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>メインコンテンツまでスキップ</title>
-      <link>https://niewmedia.com/news/#main-content</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/#main-content</guid>
-      <pubDate>Fri, 09 Jul 2027 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>パソコン音楽クラブが自身最大規模のワンマン開催、Kim Hanjoo迎えた新曲も配信中</title>
       <link>https://niewmedia.com/news/2612pasocomongaku/</link>
       <guid isPermaLink="true">https://niewmedia.com/news/2612pasocomongaku/</guid>
       <pubDate>Tue, 01 Jun 2027 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>『スター・ウォーズ／スターファイター』初予告公開、赤いライトセイバーの持ち主は？</title>
-      <link>https://niewmedia.com/news/2612starwars_nclm/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2612starwars_nclm/</guid>
-      <pubDate>Fri, 28 May 2027 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>『金曜ロードショー』で『名探偵コナン』劇場版のリクエスト募集、上位3作を放送</title>
@@ -73,6 +61,18 @@
       <pubDate>Sat, 09 Jan 2027 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>映画『国宝』が地上波初放送！ 未公開シーンを加えた拡大版で</title>
+      <link>https://niewmedia.com/news/2612kokuhou-tv/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2612kokuhou-tv/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>メインコンテンツまでスキップ</title>
+      <link>https://niewmedia.com/news/#main-content</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/#main-content</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>映画『巨頭ｵ』本編映像が公開、背筋や大森時生らのコメントも</title>
       <link>https://niewmedia.com/news/2612kyotoo/</link>
       <guid isPermaLink="true">https://niewmedia.com/news/2612kyotoo/</guid>
@@ -83,12 +83,6 @@
       <link>https://niewmedia.com/news/2612kyotoo-bamen/</link>
       <guid isPermaLink="true">https://niewmedia.com/news/2612kyotoo-bamen/</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>『CINRA Inspiring Awards』第3回の審査員に川田十夢、永井玲衣、七尾旅人、西加奈子</title>
-      <link>https://niewmedia.com/news/2612cinraawards/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2612cinraawards/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>『魚豊十周年展 UO10.』第1弾グッズ公開、直筆サイン入り図録も</title>
@@ -103,69 +97,81 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>NEWS『変身』ライブ音源決定！ “チャンカパーナ”英語版など全33曲</title>
+      <link>https://niewmedia.com/news/2612news-henshin-live/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2612news-henshin-live/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>『東京コミコン2026』来日セレブ第2弾にチャーリー・コックスら5名、メインMCも発表 NiEW編集部</title>
+      <link>https://niewmedia.com/news/2608tokyocomiccon/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2608tokyocomiccon/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ダムタイプの新作『2020』が6年越しに上演決定！ 池田亮司、アオイヤマダら参加 NiEW編集部</title>
+      <link>https://niewmedia.com/news/2608dumbtype/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2608dumbtype/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>丸山隆平×沢尻エリカW主演の映画『薔薇の鎖』公開、斉藤和義が主題歌＆音楽を担当 NiEW編集部</title>
+      <link>https://niewmedia.com/news/2607baranokusari/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2607baranokusari/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>藤子・F・不二雄のSF短編『ミノタウロスの皿』が加藤清史郎主演で舞台化 NiEW編集部</title>
+      <link>https://niewmedia.com/news/2606theminotaursplate/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2606theminotaursplate/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>YOGEE NEW WAVESの5thアルバム『HALLELUJAH』リリース決定、全国ツアーも開催 NiEW編集部</title>
+      <link>https://niewmedia.com/news/2611yogee/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2611yogee/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>コメディアスの舞台『再走！キャッチミー開封ユーキャン RTA』、60分で箱から脱出？ NiEW編集部</title>
+      <link>https://niewmedia.com/news/2611comedias/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2611comedias/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>luv、12月にバンド史上最大キャパのZepp DiverCityでワンマンライブ NiEW編集部</title>
+      <link>https://niewmedia.com/news/2603luv/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2603luv/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ソナーポケットeyeronの作品を展示＆販売、ASTOROIDによるアートイベントのチケットが発売 NiEW編集部</title>
+      <link>https://niewmedia.com/news/2611astoroid-ticket/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2611astoroid-ticket/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ソナーポケットeyeronも参加、フィギュア「ASTOROID」ペイントイベント開催 NiEW編集部</title>
+      <link>https://niewmedia.com/news/2610astoroid/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2610astoroid/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>北村蕗が新シングル“midi u”を配信リリース、ワンマンライブ『I MIDI』開催も NiEW編集部</title>
+      <link>https://niewmedia.com/news/2609kitamurahuki/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2609kitamurahuki/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>劇団南極 端栞里×劇団ヅッカ マツモトタクロウ、映画『動物』クラファン開始。</title>
       <link>https://niewmedia.com/news/2612dobutsu/</link>
       <guid isPermaLink="true">https://niewmedia.com/news/2612dobutsu/</guid>
       <pubDate>Fri, 04 Dec 2026 14:46:00 +0000</pubDate>
     </item>
     <item>
-      <title>WONK長塚らが出店、J-WAVEの都市型フェス『INSPIRE TOKYO 2026 WINTER』開催決定 NiEW編集部</title>
-      <link>https://niewmedia.com/news/26grandmarquee9inspiretokyo/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/26grandmarquee9inspiretokyo/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>仲野太賀が『あさイチ』プレミアムトークに登場、『豊臣兄弟！』の裏話も</title>
       <link>https://niewmedia.com/news/2612asaichi/</link>
       <guid isPermaLink="true">https://niewmedia.com/news/2612asaichi/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>物思いにふけるトニー・レオン。『静かな友人』アザービジュアル＆推薦コメント公開 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2611silentfriend-other/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2611silentfriend-other/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>映像と衣装の美を再び劇場で、『落下の王国 4Kデジタルリマスター』1週間限定で再上映 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2611rakkanooukoku4k/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2611rakkanooukoku4k/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>津田健次郎、田中真弓ら集結。映画『ビリーと魔法のはじまり』日本版声優を追加発表 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2611billie/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2611billie/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>植物と人の交流を描く、トニー・レオン初の欧州映画主演『静かな友人』予告公開 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2609silentfriend/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2609silentfriend/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ダンサーと京都市交響楽団がコラボ、ロームシアター京都で『ブリテン：春の交響曲』開催 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2608britten/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2608britten/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>timelesz橋本将生主演『お姉ちゃんの翠くん』新キャストに久間田琳加ら。特報映像が解禁 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2608anemidori/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2608anemidori/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「男性性」をほぐし語りなおす、和田ながらの舞台『メンズ・ティー・パーティー』 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2607wadanagara/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2607wadanagara/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ディズニー新作は歴代ヒロインと真逆？映画『ビリーと魔法のはじまり』公開決定 木幡徹己</title>
-      <link>https://niewmedia.com/news/2606hexed_nclm/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2606hexed_nclm/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
