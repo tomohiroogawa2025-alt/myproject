@@ -5,24 +5,102 @@
     <link>https://qui.tokyo/</link>
     <description>QUIの最新記事から生成した非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:41:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:42:44 +0000</lastBuildDate>
     <item>
       <title>PLACE</title>
       <link>https://qui.tokyo/shop</link>
       <guid isPermaLink="true">https://qui.tokyo/shop</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>QUI CREATIVE</title>
       <link>https://qui.tokyo/quicreative/</link>
       <guid isPermaLink="true">https://qui.tokyo/quicreative/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>広告、タイアップに関するお問い合わせ</title>
       <link>https://qui.tokyo/production-request</link>
       <guid isPermaLink="true">https://qui.tokyo/production-request</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CELINEとReebokのスニーカー「Freestyle Lo」に新色が登場</title>
+      <link>https://qui.tokyo/news/261215-celine-reebok</link>
+      <guid isPermaLink="true">https://qui.tokyo/news/261215-celine-reebok</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AVGVSTが伊勢丹新宿店でポップアップを開催、ゴッホの絵画に着想を得た限定ブレスレットも登場</title>
+      <link>https://qui.tokyo/news/261215-avgvst</link>
+      <guid isPermaLink="true">https://qui.tokyo/news/261215-avgvst</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>東京都のファッションコンクール「NFDT」「SFDA」のファイナリスト36組が決定</title>
+      <link>https://qui.tokyo/news/2612-nfdt-sfda</link>
+      <guid isPermaLink="true">https://qui.tokyo/news/2612-nfdt-sfda</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Diptyqueのホームケアコレクションに新作ハンドウォッシュが登場、バジルの香りで手肌をすっきり洗い上げる</title>
+      <link>https://qui.tokyo/news/2611-diptyque-la-droguerie-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/news/2611-diptyque-la-droguerie-collection</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MODELS</title>
+      <link>https://qui.tokyo/models</link>
+      <guid isPermaLink="true">https://qui.tokyo/models</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CREATOR</title>
+      <link>https://qui.tokyo/creator</link>
+      <guid isPermaLink="true">https://qui.tokyo/creator</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection LQUARTET 2026SS COLLECTION</title>
+      <link>https://qui.tokyo/collection/lquartet-2026ss-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/lquartet-2026ss-collection</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection LQUARTET 2026AW COLLECTION</title>
+      <link>https://qui.tokyo/collection/lquartet-2026aw-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/lquartet-2026aw-collection</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection LANVIN 2027AW COLLECTION</title>
+      <link>https://qui.tokyo/collection/lanvin-2027aw-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/lanvin-2027aw-collection</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection KENZO 2027 PRE FALL COLLECTION</title>
+      <link>https://qui.tokyo/collection/kenzo-2027-pre-fall-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/kenzo-2027-pre-fall-collection</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection Antwort 2027SS COLLECTION</title>
+      <link>https://qui.tokyo/collection/antwort-2027ss-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/antwort-2027ss-collection</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>COLLECTION</title>
+      <link>https://qui.tokyo/collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>BRAND</title>
+      <link>https://qui.tokyo/brand</link>
+      <guid isPermaLink="true">https://qui.tokyo/brand</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>衣装デザイナー・スタイリストの高橋毅が初の作品集『身衣録 SHIN-（E）-ROKU』を刊行、東京タワーで衣装展も開催</title>
@@ -40,60 +118,6 @@
       <title>ジョン・ハッセルの生前最後のライブ音源を再構築したアルバムの発売を記念し、リスニングパーティーを開催</title>
       <link>https://qui.tokyo/news/2612-jon-hassell-music-is-invisible</link>
       <guid isPermaLink="true">https://qui.tokyo/news/2612-jon-hassell-music-is-invisible</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>MODELS</title>
-      <link>https://qui.tokyo/models</link>
-      <guid isPermaLink="true">https://qui.tokyo/models</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CREATOR</title>
-      <link>https://qui.tokyo/creator</link>
-      <guid isPermaLink="true">https://qui.tokyo/creator</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection UTGY 2027AW COLLECTION</title>
-      <link>https://qui.tokyo/collection/utgy-2027aw-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/utgy-2027aw-collection</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection PERVERZE 2027SS COLLECTION</title>
-      <link>https://qui.tokyo/collection/perverze-2027ss-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/perverze-2027ss-collection</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection LANVIN 2027AW COLLECTION</title>
-      <link>https://qui.tokyo/collection/lanvin-2027aw-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/lanvin-2027aw-collection</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection KENZO 2027 PRE FALL COLLECTION</title>
-      <link>https://qui.tokyo/collection/kenzo-2027-pre-fall-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/kenzo-2027-pre-fall-collection</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection Antwort 2027SS COLLECTION</title>
-      <link>https://qui.tokyo/collection/antwort-2027ss-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/antwort-2027ss-collection</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>COLLECTION</title>
-      <link>https://qui.tokyo/collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>BRAND</title>
-      <link>https://qui.tokyo/brand</link>
-      <guid isPermaLink="true">https://qui.tokyo/brand</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -145,7 +169,7 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>KIKO KOSTADINOVとDr. Martensによるコラボレーション第2弾が登場</title>
+      <title>KIKO KOSTADINOVとDr. Martensによるコラボレーション第2弾が登場 Dec 11, 2026</title>
       <link>https://qui.tokyo/news/2612-kiko-kostadinov-dr-martens</link>
       <guid isPermaLink="true">https://qui.tokyo/news/2612-kiko-kostadinov-dr-martens</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
@@ -157,25 +181,19 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>グラフィティアーティスト CHITOが4年ぶりに東京で個展を開催、原宿「GATE」で2日間限定のポップアップも</title>
+      <title>グラフィティアーティスト CHITOが4年ぶりに東京で個展を開催、原宿「GATE」で2日間限定のポップアップも Dec 11, 2026</title>
       <link>https://qui.tokyo/news/2612-chito-chito-exhibition-in-tokyo</link>
       <guid isPermaLink="true">https://qui.tokyo/news/2612-chito-chito-exhibition-in-tokyo</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>自然との触れ合いで得られること｜GLOBERIDEの『ガサガサ探検隊』について考えてみた</title>
-      <link>https://qui.tokyo/life-style/globeride-gasagasa</link>
-      <guid isPermaLink="true">https://qui.tokyo/life-style/globeride-gasagasa</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>日々の暮らしを心地よくする、ファッション業界人の愛用品｜Vol.02 カップ編</title>
+      <title>日々の暮らしを心地よくする、ファッション業界人の愛用品｜Vol.02 カップ編 Dec 11, 2026</title>
       <link>https://qui.tokyo/life-style/2611-fashion-insiders-essentials-02</link>
       <guid isPermaLink="true">https://qui.tokyo/life-style/2611-fashion-insiders-essentials-02</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>PARCO GRAND BAZARが1/2（土）より開催、15周年を迎える大人気アニメ「ジョジョの奇妙な冒険」とタイアップ Dec 10, 2026</title>
+      <title>PARCO GRAND BAZARが1/2（土）より開催、15周年を迎える大人気アニメ「ジョジョの奇妙な冒険」とタイアップ 今回のグランバザールは、圧巻の全17種のオリジナルキービジュアルが登場。さらに、限定グッズが当たる抽選会や全国のPARCO館内のブランドコラボアイテムの発売、レストラン・カフェでのオリジナルポストカー</title>
       <link>https://qui.tokyo/news/2612-parco-grand-bazar</link>
       <guid isPermaLink="true">https://qui.tokyo/news/2612-parco-grand-bazar</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
@@ -253,39 +271,15 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ASICSがランニングイベント「SOUNDS BY.」を12/20（日）に開催 Dec 9, 2026</title>
+      <title>ASICSがランニングイベント「SOUNDS BY.」を12/20（日）に開催 「SOUNDS BY.」は、さまざまなランナーやシューズ、街との出会いを通じて、自分に合うランニングの形を見つけるための</title>
       <link>https://qui.tokyo/news/261209-asics-sounds-by</link>
       <guid isPermaLink="true">https://qui.tokyo/news/261209-asics-sounds-by</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Rainbow Disco Club 2027が全22組のフルラインアップと日割りを発表 18年目を迎える今回のRDC。第1弾で発表されたJeff Mills、Chaos In The CBD、Ben UFO、Sofia Kourtesisら11組に加え、デトロイトのエレクトロニックミュー</title>
-      <link>https://qui.tokyo/news/2612-rainbow-disco-club-2027</link>
-      <guid isPermaLink="true">https://qui.tokyo/news/2612-rainbow-disco-club-2027</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>PRADAが多彩な文化活動を紹介するカルチャーガイド「Prada Index」を創刊 これまでアートや建築、デザイン、科学、スポーツ、音楽など、幅広い分野で文化活動を展開してきた＜PRADA＞。「Prada Index」は、こうした活動を初めて一堂に紹介するものだ。ニューヨークのデザイ</title>
-      <link>https://qui.tokyo/news/2612-prada-pradaindex</link>
-      <guid isPermaLink="true">https://qui.tokyo/news/2612-prada-pradaindex</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>P.P.C.E.が山荘飯島で最新コレクションを発表するポップアップを12/11（金）より開催 今回のコレクションでは、ネルシャツにチノパンといった、自然体で気負いのないスタイルで山を歩く、かつてのハイカーの姿から着想を得たアイテムを展開。オーセンティックな佇まいに、耐久性や耐久撥水性といった機</title>
-      <link>https://qui.tokyo/news/2612-ppce-sansoiijima</link>
-      <guid isPermaLink="true">https://qui.tokyo/news/2612-ppce-sansoiijima</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>JIL SANDERが伊勢丹新宿店 メンズ館でポップアップストア「HOLIDAY EDIT」を開催 Dec 9, 2026</title>
+      <title>JIL SANDERが伊勢丹新宿店 メンズ館でポップアップストア「HOLIDAY EDIT」を開催 ポップアップストアでは、2026年秋冬ショーのコンセプトである「ホーム」を再現。温かみのある色調のカーペットや棚と、ストア中央に配された青みがかった鏡面仕上げの台がコントラストを生み出し、規律と安らぎ</title>
       <link>https://qui.tokyo/news/2612-jil-sander-popup-hokidayedit</link>
       <guid isPermaLink="true">https://qui.tokyo/news/2612-jil-sander-popup-hokidayedit</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>犬と人間を見つめる写真家エリオット・アーウィットの個展「Elliott Erwitt to the Dogs, to the People」が虎ノ門で開催 人間の膝よりも低い位置から捉えた世界。そこには、身体の大きさや視線の方向によって生まれる思いがけない関係性がある。宙に浮かぶ犬と路面に落ちる影、どこか似通った飼い主と犬の姿。アーウィットは、日常のなか</title>
-      <link>https://qui.tokyo/news/2612-elliott-erwitt-to-the-dogs-to-the-people</link>
-      <guid isPermaLink="true">https://qui.tokyo/news/2612-elliott-erwitt-to-the-dogs-to-the-people</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -304,6 +298,12 @@
       <title>贈りものにもスタイリングを。QUIエディター2人が挑戦する6つのラッピング Dec 09, 2026</title>
       <link>https://qui.tokyo/fashion/gift-wrapping</link>
       <guid isPermaLink="true">https://qui.tokyo/fashion/gift-wrapping</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ファッション業界人の審美眼が光る、大切なあの人への贈り物【ウィメンズ編】 Dec 09, 2026</title>
+      <link>https://qui.tokyo/fashion/fashion-gift-womens</link>
+      <guid isPermaLink="true">https://qui.tokyo/fashion/fashion-gift-womens</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
