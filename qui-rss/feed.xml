@@ -5,24 +5,90 @@
     <link>https://qui.tokyo/</link>
     <description>QUIの最新記事から生成した非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:10:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:12:27 +0000</lastBuildDate>
     <item>
       <title>PLACE</title>
       <link>https://qui.tokyo/shop</link>
       <guid isPermaLink="true">https://qui.tokyo/shop</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>QUI CREATIVE</title>
       <link>https://qui.tokyo/quicreative/</link>
       <guid isPermaLink="true">https://qui.tokyo/quicreative/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>広告、タイアップに関するお問い合わせ</title>
       <link>https://qui.tokyo/production-request</link>
       <guid isPermaLink="true">https://qui.tokyo/production-request</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>タンポポの綿毛を光で照らす「Sola lume」、ウサギノネドコとAmbientecによるCIBONE別注モデルが登場</title>
+      <link>https://qui.tokyo/news/2612-sola-lume-usaginonedoko-ambientec-cibone</link>
+      <guid isPermaLink="true">https://qui.tokyo/news/2612-sola-lume-usaginonedoko-ambientec-cibone</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ポーラ ミュージアム アネックスで28名のアーティストによるチャリティオークション「Where Light Emerges」展を開催</title>
+      <link>https://qui.tokyo/news/2601-where-light-emerges-pma</link>
+      <guid isPermaLink="true">https://qui.tokyo/news/2601-where-light-emerges-pma</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MODELS</title>
+      <link>https://qui.tokyo/models</link>
+      <guid isPermaLink="true">https://qui.tokyo/models</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CREATOR</title>
+      <link>https://qui.tokyo/creator</link>
+      <guid isPermaLink="true">https://qui.tokyo/creator</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection LQUARTET 2026SS COLLECTION</title>
+      <link>https://qui.tokyo/collection/lquartet-2026ss-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/lquartet-2026ss-collection</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection LQUARTET 2026AW COLLECTION</title>
+      <link>https://qui.tokyo/collection/lquartet-2026aw-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/lquartet-2026aw-collection</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection LANVIN 2027AW COLLECTION</title>
+      <link>https://qui.tokyo/collection/lanvin-2027aw-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/lanvin-2027aw-collection</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection KENZO 2027 PRE FALL COLLECTION</title>
+      <link>https://qui.tokyo/collection/kenzo-2027-pre-fall-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/kenzo-2027-pre-fall-collection</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Collection Antwort 2027SS COLLECTION</title>
+      <link>https://qui.tokyo/collection/antwort-2027ss-collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection/antwort-2027ss-collection</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>COLLECTION</title>
+      <link>https://qui.tokyo/collection</link>
+      <guid isPermaLink="true">https://qui.tokyo/collection</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>BRAND</title>
+      <link>https://qui.tokyo/brand</link>
+      <guid isPermaLink="true">https://qui.tokyo/brand</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>珠洲焼の造形と技をひもとく展覧会「珠洲のこと ―中世・奥能登のやきもの」が21_21 DESIGN SIGHTで開催</title>
@@ -43,63 +109,15 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>MODELS</title>
-      <link>https://qui.tokyo/models</link>
-      <guid isPermaLink="true">https://qui.tokyo/models</guid>
+      <title>DAUGHTERSJEWELRYがGALERIE VIE初のポップアップストアを丸の内・大阪にて12/19より同時開催</title>
+      <link>https://qui.tokyo/news/2612-daughtersjewelry-galerie-vie-popup</link>
+      <guid isPermaLink="true">https://qui.tokyo/news/2612-daughtersjewelry-galerie-vie-popup</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>釣りが常にもたらしてくれる達成感と次なる挑戦への意欲ーPUFFY 大貫亜美</title>
       <link>https://qui.tokyo/life-style/daiwa-onuki-ami</link>
       <guid isPermaLink="true">https://qui.tokyo/life-style/daiwa-onuki-ami</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CREATOR</title>
-      <link>https://qui.tokyo/creator</link>
-      <guid isPermaLink="true">https://qui.tokyo/creator</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection LQUARTET 2026SS COLLECTION</title>
-      <link>https://qui.tokyo/collection/lquartet-2026ss-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/lquartet-2026ss-collection</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection LQUARTET 2026AW COLLECTION</title>
-      <link>https://qui.tokyo/collection/lquartet-2026aw-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/lquartet-2026aw-collection</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection LANVIN 2027AW COLLECTION</title>
-      <link>https://qui.tokyo/collection/lanvin-2027aw-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/lanvin-2027aw-collection</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection KENZO 2027 PRE FALL COLLECTION</title>
-      <link>https://qui.tokyo/collection/kenzo-2027-pre-fall-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/kenzo-2027-pre-fall-collection</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Collection Antwort 2027SS COLLECTION</title>
-      <link>https://qui.tokyo/collection/antwort-2027ss-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection/antwort-2027ss-collection</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>COLLECTION</title>
-      <link>https://qui.tokyo/collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/collection</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>BRAND</title>
-      <link>https://qui.tokyo/brand</link>
-      <guid isPermaLink="true">https://qui.tokyo/brand</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -115,7 +133,7 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>東京都のファッションコンクール「NFDT」「SFDA」のファイナリスト36組が決定</title>
+      <title>東京都のファッションコンクール「NFDT」「SFDA」のファイナリスト36組が決定 Dec 15, 2026</title>
       <link>https://qui.tokyo/news/2612-nfdt-sfda</link>
       <guid isPermaLink="true">https://qui.tokyo/news/2612-nfdt-sfda</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
@@ -127,13 +145,13 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>衣装デザイナー・スタイリストの高橋毅が初の作品集『身衣録 SHIN-（E）-ROKU』を刊行、東京タワーで衣装展も開催</title>
+      <title>衣装デザイナー・スタイリストの高橋毅が初の作品集『身衣録 SHIN-（E）-ROKU』を刊行、東京タワーで衣装展も開催 Dec 14, 2026</title>
       <link>https://qui.tokyo/news/261214_tsuyoshi_takahashi</link>
       <guid isPermaLink="true">https://qui.tokyo/news/261214_tsuyoshi_takahashi</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>音を視覚で捉える、多摩美術大学の学生による「SOUND VISUAL」展がMoN Takanawaで開催中</title>
+      <title>音を視覚で捉える、多摩美術大学の学生による「SOUND VISUAL」展がMoN Takanawaで開催中 Dec 14, 2026</title>
       <link>https://qui.tokyo/news/2612-sound-visual-montakanawa</link>
       <guid isPermaLink="true">https://qui.tokyo/news/2612-sound-visual-montakanawa</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
@@ -157,13 +175,13 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Nigel Cabourn × Zatchelsのコラボレーションバッグが12/12（土）より発売 Dec 11, 2026</title>
+      <title>Nigel Cabourn × Zatchelsのコラボレーションバッグが12/12（土）より発売 今回のコラボレーションでは、＜Zatchels＞が培ってきた英国のレザークラフトと、＜Nigel Cabourn＞が大切にするヴィンテージミリタリーの歴史や機能美を融合。Nigel Cabourn W</title>
       <link>https://qui.tokyo/news/261211-nigel-cabourn-x-zatchels</link>
       <guid isPermaLink="true">https://qui.tokyo/news/261211-nigel-cabourn-x-zatchels</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>District VisionとNew Balanceが再びコラボレーション、レーシングシューズ「SC Rebel」を発売 Dec 11, 2026</title>
+      <title>District VisionとNew Balanceが再びコラボレーション、レーシングシューズ「SC Rebel」を発売 今回の「SC Rebel」は、ランニングシューズが走るための道具として、シンプルかつ丈夫につくられていた時代から着想を得たもの。当時の実用的なデザインをもとに、軽さと耐久性を兼ね備えた現代のレ</title>
       <link>https://qui.tokyo/news/261211-district-vision-new-balance</link>
       <guid isPermaLink="true">https://qui.tokyo/news/261211-district-vision-new-balance</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
@@ -217,27 +235,9 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>MARINE SERREがホリデーに向けたコレクションを発表 一点ものの再生ジュエリーやシグネチャーアイテムを展開 Dec 10, 2026</title>
+      <title>MARINE SERREがホリデーに向けたコレクションを発表 一点ものの再生ジュエリーやシグネチャーアイテムを展開 「Regenerated Jewelry」は、厳選されたヴィンテージジュエリーをメゾンのアトリエでクリーニングや修復、再加工することで新たな命を吹き込んだ一点もののコレクションだ。真鍮やクリスタルを主</title>
       <link>https://qui.tokyo/news/2612-marine-serre-holiday-collection</link>
       <guid isPermaLink="true">https://qui.tokyo/news/2612-marine-serre-holiday-collection</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>JOHN LAWRENCE SULLIVANとYOSHiKO CREATiONによる新作アクセサリーが12/11（金）より発売 2027年春夏コレクションのテーマは「Androgyny」。強さと弱さ、美しさと醜さ、規律と衝動、理性と欲望、解放と拘束、男性性と女性性。相反する要素が一つの身体の中に同時に存在する状態を「境界に存在</title>
-      <link>https://qui.tokyo/news/2612-john-lawrence-sullivan-yoshiko-creation</link>
-      <guid isPermaLink="true">https://qui.tokyo/news/2612-john-lawrence-sullivan-yoshiko-creation</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Denim TearsとTimberlandが初コラボ、ニューヨークのカルチャーを反映したブーツやアパレルを展開 本コレクションは、クリエイティブディレクターであるトレマイン・エモリーが育ったニューヨーク・クイーンズの街とコミュニティから着想を得ている。エモリーやその友人たちにとって日</title>
-      <link>https://qui.tokyo/news/2612-denim-tears-timberland</link>
-      <guid isPermaLink="true">https://qui.tokyo/news/2612-denim-tears-timberland</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CROWNとBRIEFINGが初コラボ、上質感と機能美が融合した全4型のカプセルコレクションが登場 本コレクションは、ともに日本で誕生した両ブランドに共通する「機能に裏打ちされた確かな信頼」を体現した別注ライン。ボディには、摩擦や引裂きに強いインビスタ社のCORDURA®糸を用いた「コーデュラバリス</title>
-      <link>https://qui.tokyo/news/2612-crown-briefing-capsule-collection</link>
-      <guid isPermaLink="true">https://qui.tokyo/news/2612-crown-briefing-capsule-collection</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
