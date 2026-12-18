@@ -5,11 +5,11 @@
     <link>https://transit.jp/</link>
     <description>TRANSIT.jp のトップページから最新記事を定期取得して生成した非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:31:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:31:27 +0000</lastBuildDate>
     <item>
-      <title>トルコの遺跡探訪。先史時代からビザンツ時代まで、ギョベクリテぺ、ネムルト山、トロイ、アヤソフィア…more！</title>
-      <link>https://transit.jp/article/turkiye/t74_turkiye-ruins</link>
-      <guid isPermaLink="true">https://transit.jp/article/turkiye/t74_turkiye-ruins</guid>
+      <title>News｜「スウェーデンのうつわ グスタフスベリのある暮らし」展。リサ・ラーソンらも在籍した陶磁器ブランドの歩みをたどる</title>
+      <link>https://transit.jp/article/sweden/gustavsberg</link>
+      <guid isPermaLink="true">https://transit.jp/article/sweden/gustavsberg</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -29,6 +29,18 @@
       <link>https://transit.jp/article/hokkaido/editorspick_yururi-island</link>
       <guid isPermaLink="true">https://transit.jp/article/hokkaido/editorspick_yururi-island</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>WOWOW × TRANSITの旅番組「ACROSS with TRANSIT」始まる！ 2027年1月から放送予定</title>
+      <link>https://transit.jp/article/turkiye/across-with-transit_wowow</link>
+      <guid isPermaLink="true">https://transit.jp/article/turkiye/across-with-transit_wowow</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>トルコ特集発売イベント 12/11（金）＠代官山 高野ユリカ、佐藤健寿×編集部 「過去と現在が交差する、 不思議の世界トルコで」</title>
+      <link>https://transit.jp/article/turkiye/transit74_event</link>
+      <guid isPermaLink="true">https://transit.jp/article/turkiye/transit74_event</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
