@@ -5,7 +5,7 @@
     <link>https://qui.tokyo/</link>
     <description>QUIの最新記事から生成した非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:51:32 +0000</lastBuildDate>
     <item>
       <title>PLACE</title>
       <link>https://qui.tokyo/shop</link>
@@ -22,6 +22,12 @@
       <title>広告、タイアップに関するお問い合わせ</title>
       <link>https://qui.tokyo/production-request</link>
       <guid isPermaLink="true">https://qui.tokyo/production-request</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>街では流れないクリスマスソング 2026 | ディスクユニオンスタッフが教える、かけがえのない音楽 # 31</title>
+      <link>https://qui.tokyo/music/2612-diskunion-31</link>
+      <guid isPermaLink="true">https://qui.tokyo/music/2612-diskunion-31</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -109,7 +115,7 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>NICENESS 2027年春夏コレクション、工藤佑斗によるポラロイド写真展を開催</title>
+      <title>NICENESS 2027年春夏コレクション、工藤佑斗によるポラロイド写真展を開催 Dec 18, 2026</title>
       <link>https://qui.tokyo/news/2612-niceness-yuto-kudo</link>
       <guid isPermaLink="true">https://qui.tokyo/news/2612-niceness-yuto-kudo</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
@@ -181,7 +187,7 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>New BalanceとBAKLAVAの新たなコラボレーションモデル「2811」が登場 Dec 17, 2026</title>
+      <title>New BalanceとBAKLAVAの新たなコラボレーションモデル「2811」が登場 長年にわたる＜New Balance＞とアクション・ブロンソンのコラボレーションを経て誕生した「2811」は、彼にとって初となるオリジナルシルエット。今回は、グリーンとブルーを大胆に組み合わせた「Ra</title>
       <link>https://qui.tokyo/news/26120new-balance-baklava-2811</link>
       <guid isPermaLink="true">https://qui.tokyo/news/26120new-balance-baklava-2811</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
@@ -298,12 +304,6 @@
       <title>034 Dec 17.2026 Samuel Zelig DUFFLE PANT</title>
       <link>https://qui.tokyo/today/202612-034</link>
       <guid isPermaLink="true">https://qui.tokyo/today/202612-034</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>033 Dec 16.2026 DAGGER MEDS HOOD</title>
-      <link>https://qui.tokyo/today/202612-033</link>
-      <guid isPermaLink="true">https://qui.tokyo/today/202612-033</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
