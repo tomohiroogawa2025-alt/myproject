@@ -5,7 +5,13 @@
     <link>https://transit.jp/</link>
     <description>TRANSIT.jp のトップページから最新記事を定期取得して生成した非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:05:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:20:58 +0000</lastBuildDate>
+    <item>
+      <title>ラトビア東部のラトガレ地方、湖と森の暮らしを感じる旅へ</title>
+      <link>https://transit.jp/article/latvia/latgale_lifestyle-travel</link>
+      <guid isPermaLink="true">https://transit.jp/article/latvia/latgale_lifestyle-travel</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>トルコの遺跡探訪。先史時代からビザンツ時代まで、ギョベクリテぺ、ネムルト山、トロイ、アヤソフィア…more！</title>
       <link>https://transit.jp/article/turkiye/t74_turkiye-ruins</link>
@@ -17,6 +23,12 @@
       <link>https://transit.jp/article/sweden/gustavsberg</link>
       <guid isPermaLink="true">https://transit.jp/article/sweden/gustavsberg</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>アララト山、聖と俗のはざまで【後編】 アララト山とは何か? 麓の町ドウバヤズットの人たちにとっての山の姿。by 内田洋介（編集者）</title>
+      <link>https://transit.jp/article/turkiye/mount-ararat-2</link>
+      <guid isPermaLink="true">https://transit.jp/article/turkiye/mount-ararat-2</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>アララト山、聖と俗のはざまで【前編】 ノアの方舟の伝説を聞きながら、アララト山登山へ。by 内田洋介（編集者）</title>
