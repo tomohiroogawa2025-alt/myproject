@@ -5,7 +5,7 @@
     <link>https://niewmedia.com/news/</link>
     <description>NiEWのNEWS新着記事から生成した非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:49:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:19:39 +0000</lastBuildDate>
     <item>
       <title>10代の応募が3年で4倍に。自主映画コンペ『PFFアワード2027』が2月から作品募集</title>
       <link>https://niewmedia.com/news/2612pff49/</link>
@@ -13,16 +13,22 @@
       <pubDate>Fri, 17 Sep 2027 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>メインコンテンツまでスキップ</title>
-      <link>https://niewmedia.com/news/#main-content</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/#main-content</guid>
-      <pubDate>Fri, 17 Sep 2027 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>実写映画『ゼルダの伝説』の予告編が公開、ガノンドロフ役などキャストも解禁</title>
       <link>https://niewmedia.com/news/2612zeldamovie/</link>
       <guid isPermaLink="true">https://niewmedia.com/news/2612zeldamovie/</guid>
       <pubDate>Thu, 29 Apr 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>奈緒主演、石川寛監督13年ぶり長編『あをの情』公開決定、特報も解禁</title>
+      <link>https://niewmedia.com/news/2612awonojyo/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2612awonojyo/</guid>
+      <pubDate>Fri, 23 Apr 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>メインコンテンツまでスキップ</title>
+      <link>https://niewmedia.com/news/#main-content</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/#main-content</guid>
+      <pubDate>Fri, 23 Apr 2027 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>浅草九劇10周年公演『ガールズ・イン・ザ・ピンク』上演決定</title>
@@ -67,12 +73,6 @@
       <pubDate>Fri, 12 Mar 2027 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>“カーマは気まぐれ”で知られるCulture Clubのドキュメンタリー映画が公開決定</title>
-      <link>https://niewmedia.com/news/2612boygeorgecultureclub/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2612boygeorgecultureclub/</guid>
-      <pubDate>Fri, 19 Feb 2027 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>モトーラ世理奈主演の映画『とびらをあけたら』、月夜の儀式の本編映像</title>
       <link>https://niewmedia.com/news/2612tobiake/</link>
       <guid isPermaLink="true">https://niewmedia.com/news/2612tobiake/</guid>
@@ -83,6 +83,12 @@
       <link>https://niewmedia.com/news/2612tabekkodoubutsu/</link>
       <guid isPermaLink="true">https://niewmedia.com/news/2612tabekkodoubutsu/</guid>
       <pubDate>Wed, 06 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ブルーノ・マーズが史上最大級の来日ドームツアーを開催、全国6都市12公演を巡る NiEW編集部</title>
+      <link>https://niewmedia.com/news/2606bruno-mars/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2606bruno-mars/</guid>
+      <pubDate>Mon, 04 Jan 2027 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>映画『国宝』が地上波初放送！ 未公開シーンを加えた拡大版で NiEW編集部</title>
@@ -139,18 +145,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>入場無料『exPoP!!!!!』12月はomeme tenten、えんどあ。、Quw、o_all、回春李が出演 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2612expop/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2612expop/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>うさぎの喘ギの舞台『なみだ、となり』ロームシアター京都で上演 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2609usagi/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2609usagi/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>eyedの“rage”MVが公開、日本家屋と「金継ぎ」で描く伝統と革新の交差</title>
       <link>https://niewmedia.com/news/2612eyedrage/</link>
       <guid isPermaLink="true">https://niewmedia.com/news/2612eyedrage/</guid>
@@ -175,10 +169,16 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>愛で沈黙は破れるか？ エリア51の音楽演劇『鳴っちゃってどうしよう、愛』上演 NiEW編集部</title>
-      <link>https://niewmedia.com/news/2610area51/</link>
-      <guid isPermaLink="true">https://niewmedia.com/news/2610area51/</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <title>あだち充、矢沢あいら漫画家40名も参加。『明治ミルクチョコレート100周年展』開催 NiEW編集部</title>
+      <link>https://niewmedia.com/news/2610mchoco/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2610mchoco/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bialystocksの4thアルバム『Savanna』リリース決定、ツアー追加公演も発表 NiEW編集部</title>
+      <link>https://niewmedia.com/news/2610bialystocks/</link>
+      <guid isPermaLink="true">https://niewmedia.com/news/2610bialystocks/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
